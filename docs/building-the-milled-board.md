@@ -4,6 +4,20 @@ The milled board is double-sided, 50 x 75.5 mm, and drawn for a mill that can cu
 
 **Nobody has built this board yet.** Mill one, and check it with a multimeter before plugging in a Pico.
 
+## Files
+
+The files are in [hardware/mill/production](../hardware/mill/production). They all start at the lower left corner of the board, seen from the top, so they line up with each other.
+
+| File | What it is |
+| --- | --- |
+| `PICOmingOut-mill-F_Cu.gtl` | top copper |
+| `PICOmingOut-mill-B_Cu.gbl` | bottom copper, drawn as seen through the board from the top |
+| `PICOmingOut-mill.drl` | all holes |
+| `PICOmingOut-mill-Edge_Cuts.gm1` | board outline and antenna notch |
+| `PICOmingOut-mill-Engrave.gbr` | pin names, optional |
+
+Mirror the bottom copper in the CAM software, or let it do so when the board is flipped. The two sides must line up well: drill the holes from one side, and use them or a pair of dowel pins to place the board after flipping it.
+
 ## Milling
 
 | Setting | Value |

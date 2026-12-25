@@ -41,6 +41,15 @@ A USB-C connector or breakout wired to J3 needs its own 5.1 kΩ resistors on CC1
 
 **Use one USB port at a time.** J3, J4 and the Pico's own Micro-B port share the same power and data lines.
 
+## Making one
+
+| Version | File | How |
+| --- | --- | --- |
+| Fab | [PICOmingOut-fab-gerbers.zip](hardware/fab/production/PICOmingOut-fab-gerbers.zip) | Upload it to the fab. 2 layers, 1.6 mm thick, 1 oz copper; the usual default settings are fine |
+| Milled | [hardware/mill/production](hardware/mill/production) | See [Building the milled board](docs/building-the-milled-board.md) |
+
+After changing a board in KiCad, run `hardware/export.sh` to check both boards and write these files again.
+
 ## Parts
 
 | Part | Quantity | Notes |

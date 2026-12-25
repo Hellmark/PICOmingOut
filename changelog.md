@@ -11,3 +11,7 @@ The Pico slots in rather than being soldered. `hardware/lib` holds one part for 
 Both boards are laid out at 50 x 75.5 mm, with the pin terminals along the long edges, the USB-C connector and USB terminal at the Pico's USB end, and an M3 hole in each corner. A 13 mm wide notch at the other end keeps copper and board away from the antenna on the W models, as their datasheets ask. The fab board passes KiCad's design rule check with only silkscreen warnings at the board edge, and the milled board passes with none.
 
 The milled board keeps 0.4 mm between all copper of different nets and has its own copies of the parts in `hardware/lib` (names ending in `_Mill`), without copper where an unplated hole could not be soldered. Its vertical USB-C connector has grounded metal tabs that rest on the board over the data traces, so it needs tape there. That, the wire links and the soldering order are in `docs/building-the-milled-board.md`. Pin names for engraving are on a separate Engrave layer, because the silkscreen crosses live traces.
+
+## 2026-12-24 (manufacturing files)
+
+Added the files to make both boards: a zip of Gerbers and drill files to upload to a fab, and separate copper, drill, outline and engraving files for a mill. `hardware/export.sh` checks both boards and writes them again after a change. Reading the milled files back confirmed at least 0.4 mm between copper areas, and that all 108 holes line up with their pads.
