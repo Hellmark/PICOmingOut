@@ -4959,7 +4959,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TerminalBlock:TerminalBlock_Xinya_XY308-2.54-4P_1x04_P2.54mm_Horizontal"
+		(property "Footprint" "PICOmingOut:Terminal_1x04_Mill"
 			(at 170.18 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -5261,7 +5261,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+		(property "Footprint" "PICOmingOut:R_Axial_P7.62mm_Mill"
 			(at 124.46 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -5566,7 +5566,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+		(property "Footprint" "PICOmingOut:R_Axial_P7.62mm_Mill"
 			(at 111.76 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -5645,7 +5645,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TerminalBlock:TerminalBlock_Xinya_XY308-2.54-20P_1x20_P2.54mm_Horizontal"
+		(property "Footprint" "PICOmingOut:Terminal_1x20_Mill"
 			(at 81.28 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -6002,7 +6002,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TerminalBlock:TerminalBlock_Xinya_XY308-2.54-20P_1x20_P2.54mm_Horizontal"
+		(property "Footprint" "PICOmingOut:Terminal_1x20_Mill"
 			(at 193.04 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -6279,7 +6279,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_G-Switch_GT-USB-7051x"
+		(property "Footprint" "PICOmingOut:GT-USB-7051A_Mill"
 			(at 55.88 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -6472,7 +6472,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PICOmingOut:Pico_Slot"
+		(property "Footprint" "PICOmingOut:Pico_Slot_Mill"
 			(at 137.16 71.12 0)
 			(hide yes)
 			(show_name no)
